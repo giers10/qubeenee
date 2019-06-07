@@ -662,7 +662,7 @@
                     "nodeGraph" : {
                         "edges" : [
                             {
-                                "fromNode" : 1, 
+                                "fromNode" : 2, 
                                 "fromOutput" : 0, 
                                 "toInput" : 0, 
                                 "toNode" : 0
@@ -736,10 +736,10 @@
                                         0.800000011920929, 
                                         1.0
                                     ], 
+                                    0.44545453786849976, 
+                                    0.26363635063171387, 
                                     0.0, 
-                                    0.0, 
-                                    0.0, 
-                                    1.0, 
+                                    0.09545457363128662, 
                                     0.0, 
                                     0.0, 
                                     0.0, 
@@ -795,50 +795,25 @@
                     "nodeGraph" : {
                         "edges" : [
                             {
-                                "fromNode" : 1, 
+                                "fromNode" : 0, 
                                 "fromOutput" : 0, 
                                 "toInput" : 1, 
-                                "toNode" : 2
+                                "toNode" : 3
                             }, 
                             {
-                                "fromNode" : 2, 
-                                "fromOutput" : 0, 
-                                "toInput" : 0, 
-                                "toNode" : 0
-                            }, 
-                            {
-                                "fromNode" : 3, 
+                                "fromNode" : 1, 
                                 "fromOutput" : 0, 
                                 "toInput" : 2, 
+                                "toNode" : 3
+                            }, 
+                            {
+                                "fromNode" : 4, 
+                                "fromOutput" : 0, 
+                                "toInput" : 0, 
                                 "toNode" : 2
                             }
                         ], 
                         "nodes" : [
-                            {
-                                "inputs" : [
-                                    [
-                                        0, 
-                                        0, 
-                                        0, 
-                                        0
-                                    ], 
-                                    [
-                                        0, 
-                                        0, 
-                                        0, 
-                                        0
-                                    ], 
-                                    [
-                                        0.0, 
-                                        0.0, 
-                                        0.0
-                                    ]
-                                ], 
-                                "is_active_output" : true, 
-                                "name" : "Material Output", 
-                                "outputs" : [], 
-                                "type" : "OUTPUT_MATERIAL"
-                            }, 
                             {
                                 "inputs" : [
                                     [
@@ -866,6 +841,53 @@
                                     ]
                                 ], 
                                 "type" : "BSDF_GLASS"
+                            }, 
+                            {
+                                "inputs" : [
+                                    [
+                                        1.0, 
+                                        1.0, 
+                                        1.0, 
+                                        1.0
+                                    ], 
+                                    1.0
+                                ], 
+                                "is_active_output" : false, 
+                                "name" : "Emission", 
+                                "outputs" : [
+                                    [
+                                        0, 
+                                        0, 
+                                        0, 
+                                        0
+                                    ]
+                                ], 
+                                "type" : "EMISSION"
+                            }, 
+                            {
+                                "inputs" : [
+                                    [
+                                        0, 
+                                        0, 
+                                        0, 
+                                        0
+                                    ], 
+                                    [
+                                        0, 
+                                        0, 
+                                        0, 
+                                        0
+                                    ], 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ]
+                                ], 
+                                "is_active_output" : true, 
+                                "name" : "Material Output", 
+                                "outputs" : [], 
+                                "type" : "OUTPUT_MATERIAL"
                             }, 
                             {
                                 "inputs" : [
@@ -898,15 +920,54 @@
                             {
                                 "inputs" : [
                                     [
-                                        1.0, 
-                                        1.0, 
-                                        1.0, 
+                                        0.800000011920929, 
+                                        0.800000011920929, 
+                                        0.800000011920929, 
                                         1.0
                                     ], 
-                                    1.0
+                                    0.0, 
+                                    [
+                                        1.0, 
+                                        0.20000000298023224, 
+                                        0.10000000149011612
+                                    ], 
+                                    [
+                                        0.800000011920929, 
+                                        0.800000011920929, 
+                                        0.800000011920929, 
+                                        1.0
+                                    ], 
+                                    0.0, 
+                                    0.5, 
+                                    0.0, 
+                                    0.5, 
+                                    0.0, 
+                                    0.0, 
+                                    0.0, 
+                                    0.5, 
+                                    0.0, 
+                                    0.029999999329447746, 
+                                    1.4500000476837158, 
+                                    0.7862595319747925, 
+                                    0.0, 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ]
                                 ], 
                                 "is_active_output" : false, 
-                                "name" : "Emission", 
+                                "name" : "Principled BSDF", 
                                 "outputs" : [
                                     [
                                         0, 
@@ -915,7 +976,7 @@
                                         0
                                     ]
                                 ], 
-                                "type" : "EMISSION"
+                                "type" : "BSDF_PRINCIPLED"
                             }
                         ]
                     }
@@ -1301,9 +1362,10 @@
         {
             "extensions" : {
                 "S8S_v3d_scene_data" : {
-                    "aaMethod" : "AUTO", 
+                    "aaMethod" : "MSAA8", 
                     "light" : 0, 
                     "physicallyCorrectLights" : true, 
+                    "useHDR" : true, 
                     "worldMaterial" : 4
                 }
             }, 
