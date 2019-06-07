@@ -1,0 +1,74 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <tab name="Init" type="InitTab" active="true" scrollx="283.50000000000006" scrolly="394.5" scale="0.9">
+    <block type="initSettings" id="j!,W}Q)OOTZiaz|^.^3#" x="-270" y="-330">
+      <field name="LOAD_COMP_ASSETS">FALSE</field>
+      <field name="FULLSCREEN">FALSE</field>
+      <field name="BKG_TRANSPARENCY">TRUE</field>
+      <field name="PRESERVE_DRAW_BUF">FALSE</field>
+      <field name="FADE_ANNOTATIONS">TRUE</field>
+    </block>
+  </tab>
+  <tab name="Main" type="MainTab" active="false" scrollx="227.50000000000006" scrolly="415.5000000000001" scale="0.9">
+    <block type="whenClicked" id="VqdFSAMNy2s9dV;DeF8R" x="-210" y="-250">
+      <mutation enableifmissed="false"></mutation>
+      <value name="VALUE">
+        <block type="objectList" id="PH*#jp%0:0P`YjJL[ku%">
+          <field name="FIELDNAME">bit</field>
+        </block>
+      </value>
+      <statement name="DO">
+        <block type="controls_if" id="~JL75kPc/~8LDxp#,=?d">
+          <mutation else="1"></mutation>
+          <value name="IF0">
+            <block type="logic_compare" id="caQpt~RfDW,voHUh^7(}">
+              <field name="OP">EQ</field>
+              <value name="A">
+                <block type="getObjectMaterial" id="q=LE[/,okO~Zz_K$:YDC">
+                  <value name="VALUE">
+                    <block type="objectList" id="q6X3:!j.g=|4J_(9yVpl">
+                      <field name="FIELDNAME">bit</field>
+                    </block>
+                  </value>
+                </block>
+              </value>
+              <value name="B">
+                <block type="materialList" id="aOT`wJZ!v60cr+BOb~g?">
+                  <field name="FIELDNAME">white</field>
+                </block>
+              </value>
+            </block>
+          </value>
+          <statement name="DO0">
+            <block type="assignMaterial" id="Yz9wxOI2aD;%z2u1mNQR">
+              <value name="VALUE2">
+                <block type="materialList" id=".767#`#J0Vgx+TS_tk5:">
+                  <field name="FIELDNAME">black</field>
+                </block>
+              </value>
+              <value name="VALUE1">
+                <block type="objectList" id=".*yUn3lEEHmT.;U.U=9U">
+                  <field name="FIELDNAME">bit</field>
+                </block>
+              </value>
+            </block>
+          </statement>
+          <statement name="ELSE">
+            <block type="assignMaterial" id="sjLg:fuR`C(lpYMB+6][">
+              <value name="VALUE2">
+                <block type="materialList" id="Dk{Jv.%Zr`NW7WH~m.c*">
+                  <field name="FIELDNAME">white</field>
+                </block>
+              </value>
+              <value name="VALUE1">
+                <block type="objectList" id=")3=!79V?aBN.ie1`GzaT">
+                  <field name="FIELDNAME">bit</field>
+                </block>
+              </value>
+            </block>
+          </statement>
+        </block>
+      </statement>
+    </block>
+  </tab>
+  <editorsettings width="700" height="789"></editorsettings>
+</xml>

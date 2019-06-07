@@ -1,0 +1,180 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <tab name="Init" type="InitTab" active="false" scrollx="260.2370632881758" scrolly="349.97398166340884" scale="0.8973691837523303">
+    <block type="addHTMLElement" id="Ob_h`2Mp@/Ot47MRmc4v" x="-30" y="-390">
+      <field name="ELEMENT">input</field>
+      <value name="ID">
+        <block type="text" id="k#.GGV22dQssz6~=B.Dz">
+          <field name="TEXT">lightness</field>
+        </block>
+      </value>
+      <next>
+        <block type="setHTMLElemAttribute" id="bmdxN^mA;yGbS(miqgn1">
+          <field name="ATTRIBUTE">type</field>
+          <field name="PARENT">FALSE</field>
+          <value name="VALUE">
+            <block type="text" id="EMMNB$uuC52q2z|.$^%@">
+              <field name="TEXT">range</field>
+            </block>
+          </value>
+          <value name="ID">
+            <block type="text" id="v(*@7utS?.qQ){12Wwbs">
+              <field name="TEXT">lightness</field>
+            </block>
+          </value>
+        </block>
+      </next>
+    </block>
+    <block type="initSettings" id="j!,W}Q)OOTZiaz|^.^3#" x="-270" y="-330">
+      <field name="LOAD_COMP_ASSETS">FALSE</field>
+      <field name="FULLSCREEN">FALSE</field>
+      <field name="BKG_TRANSPARENCY">TRUE</field>
+      <field name="PRESERVE_DRAW_BUF">FALSE</field>
+      <field name="FADE_ANNOTATIONS">TRUE</field>
+    </block>
+    <block type="addHTMLElement" id="516CWdn7I~0F6Z`|@iYi" x="-30" y="-210">
+      <field name="ELEMENT">input</field>
+      <value name="ID">
+        <block type="text" id="z)VUePk;wHeNi0NgV:1$">
+          <field name="TEXT">hue</field>
+        </block>
+      </value>
+      <next>
+        <block type="setHTMLElemAttribute" id="9L5eZ)jE.l2%LwGp;JU}">
+          <field name="ATTRIBUTE">type</field>
+          <field name="PARENT">FALSE</field>
+          <value name="VALUE">
+            <block type="text" id="N{0wU}XX{qh29IK9[a2P">
+              <field name="TEXT">range</field>
+            </block>
+          </value>
+          <value name="ID">
+            <block type="text" id="_G,A/Ps%pkR_l-1/N[n]">
+              <field name="TEXT">hue</field>
+            </block>
+          </value>
+        </block>
+      </next>
+    </block>
+    <block type="addHTMLElement" id="l#Y#~sFI3oj86xMq6J#9" x="-30" y="-70">
+      <field name="ELEMENT">input</field>
+      <value name="ID">
+        <block type="text" id="-t4xhUsgdL1.n+}A,@;]">
+          <field name="TEXT">saturation</field>
+        </block>
+      </value>
+      <next>
+        <block type="setHTMLElemAttribute" id="wEs~`lNFzbOpt07ll.o/">
+          <field name="ATTRIBUTE">type</field>
+          <field name="PARENT">FALSE</field>
+          <value name="VALUE">
+            <block type="text" id="d.8QqsS|VC$e;Ovm4tF}">
+              <field name="TEXT">range</field>
+            </block>
+          </value>
+          <value name="ID">
+            <block type="text" id="dzKN-gHDt%W-IZp^@O$J">
+              <field name="TEXT">saturation</field>
+            </block>
+          </value>
+        </block>
+      </next>
+    </block>
+    <block type="setHTMLElemStyle" id="m$[cd}79`:^a:HOD]i|-" x="-290" y="50">
+      <field name="PROPERTY">backgroundColor</field>
+      <field name="PARENT">FALSE</field>
+      <value name="VALUE">
+        <block type="text" id="aQ3?p%(*0e{+M^Xp*Wlf">
+          <field name="TEXT">rgb(127,127,127)</field>
+        </block>
+      </value>
+      <value name="ID">
+        <block type="HTMLBody" id="a4{xLiQ~`h|$M!=$J=WA"></block>
+      </value>
+    </block>
+  </tab>
+  <tab name="Main" type="MainTab" active="true" scrollx="189.02337646484324" scrolly="226.89143371582054" scale="0.8999999999999999">
+    <block type="whenClicked" id="VqdFSAMNy2s9dV;DeF8R" x="-210" y="-250">
+      <mutation enableifmissed="false"></mutation>
+      <value name="VALUE">
+        <block type="objectList" id="PH*#jp%0:0P`YjJL[ku%">
+          <field name="FIELDNAME">bit</field>
+        </block>
+      </value>
+      <statement name="DO">
+        <block type="controls_if" id="~JL75kPc/~8LDxp#,=?d">
+          <mutation else="1"></mutation>
+          <value name="IF0">
+            <block type="logic_compare" id="caQpt~RfDW,voHUh^7(}">
+              <field name="OP">EQ</field>
+              <value name="A">
+                <block type="getObjectMaterial" id="q=LE[/,okO~Zz_K$:YDC">
+                  <value name="VALUE">
+                    <block type="objectList" id="q6X3:!j.g=|4J_(9yVpl">
+                      <field name="FIELDNAME">bit</field>
+                    </block>
+                  </value>
+                </block>
+              </value>
+              <value name="B">
+                <block type="materialList" id="aOT`wJZ!v60cr+BOb~g?">
+                  <field name="FIELDNAME">white</field>
+                </block>
+              </value>
+            </block>
+          </value>
+          <statement name="DO0">
+            <block type="assignMaterial" id="Yz9wxOI2aD;%z2u1mNQR">
+              <value name="VALUE2">
+                <block type="materialList" id=".767#`#J0Vgx+TS_tk5:">
+                  <field name="FIELDNAME">black</field>
+                </block>
+              </value>
+              <value name="VALUE1">
+                <block type="objectList" id=".*yUn3lEEHmT.;U.U=9U">
+                  <field name="FIELDNAME">bit</field>
+                </block>
+              </value>
+            </block>
+          </statement>
+          <statement name="ELSE">
+            <block type="assignMaterial" id="sjLg:fuR`C(lpYMB+6][">
+              <value name="VALUE2">
+                <block type="materialList" id="Dk{Jv.%Zr`NW7WH~m.c*">
+                  <field name="FIELDNAME">white</field>
+                </block>
+              </value>
+              <value name="VALUE1">
+                <block type="objectList" id=")3=!79V?aBN.ie1`GzaT">
+                  <field name="FIELDNAME">bit</field>
+                </block>
+              </value>
+            </block>
+          </statement>
+        </block>
+      </statement>
+    </block>
+    <block type="whenClicked" id="A8mV__l^wUszs3DbQ7$N" x="1" y="76">
+      <mutation enableifmissed="false"></mutation>
+      <value name="VALUE">
+        <block type="objectList" id="^..(2_C{cjY1$PhHX9XQ">
+          <field name="FIELDNAME">qubit_controller</field>
+        </block>
+      </value>
+      <statement name="DO">
+        <block type="dragMove" id="5{hamS]l^diNZ_?={UNM">
+          <field name="MODE">XY</field>
+          <value name="TARGETOBJ">
+            <block type="objectList" id="rHOSmM)n,Q}U{eykuH}|">
+              <field name="FIELDNAME">qubit_controller</field>
+            </block>
+          </value>
+        </block>
+      </statement>
+    </block>
+    <block type="objectList" id="7NXm)etu[.=wr}w^i(Ap" x="370" y="150">
+      <field name="FIELDNAME">qubit_controller</field>
+    </block>
+    <block type="whenDraggedOver" id="x7;j`9Tr6$fIW]tXfLwm" x="30" y="230"></block>
+  </tab>
+  <editorsettings width="965" height="750"></editorsettings>
+</xml>
