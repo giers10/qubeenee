@@ -155,9 +155,9 @@
         {
             "bufferView" : 10, 
             "componentType" : 5123, 
-            "count" : 2880, 
+            "count" : 11904, 
             "max" : [
-                558
+                2784
             ], 
             "min" : [
                 0
@@ -167,27 +167,27 @@
         {
             "bufferView" : 11, 
             "componentType" : 5126, 
-            "count" : 559, 
+            "count" : 2785, 
             "max" : [
-                2.000000476837158, 
-                2.0, 
-                2.0000007152557373
+                1.9744627475738525, 
+                1.9951533079147339, 
+                1.9744629859924316
             ], 
             "min" : [
-                -1.9999996423721313, 
-                -2.0, 
-                -2.0
+                -1.9744620323181152, 
+                -1.9951533079147339, 
+                -1.9744620323181152
             ], 
             "type" : "VEC3"
         }, 
         {
             "bufferView" : 12, 
             "componentType" : 5126, 
-            "count" : 559, 
+            "count" : 2785, 
             "max" : [
+                0.999969482421875, 
                 1.0, 
-                1.0, 
-                1.0
+                0.999969482421875
             ], 
             "min" : [
                 -1.0, 
@@ -199,16 +199,16 @@
         {
             "bufferView" : 13, 
             "componentType" : 5126, 
-            "count" : 559, 
+            "count" : 2785, 
             "max" : [
                 1.0, 
-                0.04912349209189415, 
+                0.2077999711036682, 
                 1.0, 
                 1.0
             ], 
             "min" : [
                 -1.0, 
-                -0.0491236187517643, 
+                -0.2078000009059906, 
                 -1.0, 
                 1.0
             ], 
@@ -217,7 +217,7 @@
         {
             "bufferView" : 14, 
             "componentType" : 5126, 
-            "count" : 559, 
+            "count" : 2785, 
             "max" : [
                 1.000000238418579, 
                 1.0
@@ -231,9 +231,9 @@
         {
             "bufferView" : 15, 
             "componentType" : 5123, 
-            "count" : 2880, 
+            "count" : 23808, 
             "max" : [
-                558
+                5577
             ], 
             "min" : [
                 0
@@ -243,25 +243,25 @@
         {
             "bufferView" : 16, 
             "componentType" : 5126, 
-            "count" : 559, 
+            "count" : 5578, 
             "max" : [
-                2.000000476837158, 
-                2.0, 
-                2.0000007152557373
+                1.9744627475738525, 
+                1.9951533079147339, 
+                1.9744629859924316
             ], 
             "min" : [
-                -1.9999996423721313, 
-                -2.0, 
-                -2.0
+                -1.9744620323181152, 
+                -1.9951533079147339, 
+                -1.9744620323181152
             ], 
             "type" : "VEC3"
         }, 
         {
             "bufferView" : 17, 
             "componentType" : 5126, 
-            "count" : 559, 
+            "count" : 5578, 
             "max" : [
-                1.0, 
+                0.999969482421875, 
                 1.0, 
                 1.0
             ], 
@@ -275,25 +275,25 @@
         {
             "bufferView" : 18, 
             "componentType" : 5126, 
-            "count" : 559, 
+            "count" : 5578, 
             "max" : [
                 1.0, 
-                0.04912349209189415, 
+                0.207809716463089, 
                 1.0, 
                 1.0
             ], 
             "min" : [
                 -1.0, 
-                -0.0491236187517643, 
+                -0.20780974626541138, 
                 -1.0, 
-                1.0
+                -1.0
             ], 
             "type" : "VEC4"
         }, 
         {
             "bufferView" : 19, 
             "componentType" : 5126, 
-            "count" : 559, 
+            "count" : 5578, 
             "max" : [
                 1.000000238418579, 
                 1.0
@@ -448,98 +448,98 @@
         }, 
         {
             "buffer" : 0, 
-            "byteLength" : 5760, 
+            "byteLength" : 23808, 
             "byteOffset" : 400, 
             "target" : 34963
         }, 
         {
             "buffer" : 0, 
-            "byteLength" : 6708, 
-            "byteOffset" : 6160, 
+            "byteLength" : 33420, 
+            "byteOffset" : 24208, 
             "target" : 34962
         }, 
         {
             "buffer" : 0, 
-            "byteLength" : 6708, 
-            "byteOffset" : 12868, 
+            "byteLength" : 33420, 
+            "byteOffset" : 57628, 
             "target" : 34962
         }, 
         {
             "buffer" : 0, 
-            "byteLength" : 8944, 
-            "byteOffset" : 19576, 
+            "byteLength" : 44560, 
+            "byteOffset" : 91048, 
             "target" : 34962
         }, 
         {
             "buffer" : 0, 
-            "byteLength" : 4472, 
-            "byteOffset" : 28520, 
+            "byteLength" : 22280, 
+            "byteOffset" : 135608, 
+            "target" : 34962
+        }, 
+        {
+            "buffer" : 0, 
+            "byteLength" : 47616, 
+            "byteOffset" : 157888, 
+            "target" : 34963
+        }, 
+        {
+            "buffer" : 0, 
+            "byteLength" : 66936, 
+            "byteOffset" : 205504, 
+            "target" : 34962
+        }, 
+        {
+            "buffer" : 0, 
+            "byteLength" : 66936, 
+            "byteOffset" : 272440, 
+            "target" : 34962
+        }, 
+        {
+            "buffer" : 0, 
+            "byteLength" : 89248, 
+            "byteOffset" : 339376, 
+            "target" : 34962
+        }, 
+        {
+            "buffer" : 0, 
+            "byteLength" : 44624, 
+            "byteOffset" : 428624, 
             "target" : 34962
         }, 
         {
             "buffer" : 0, 
             "byteLength" : 5760, 
-            "byteOffset" : 32992, 
+            "byteOffset" : 473248, 
             "target" : 34963
         }, 
         {
             "buffer" : 0, 
             "byteLength" : 6708, 
-            "byteOffset" : 38752, 
+            "byteOffset" : 479008, 
             "target" : 34962
         }, 
         {
             "buffer" : 0, 
             "byteLength" : 6708, 
-            "byteOffset" : 45460, 
+            "byteOffset" : 485716, 
             "target" : 34962
         }, 
         {
             "buffer" : 0, 
             "byteLength" : 8944, 
-            "byteOffset" : 52168, 
+            "byteOffset" : 492424, 
             "target" : 34962
         }, 
         {
             "buffer" : 0, 
             "byteLength" : 4472, 
-            "byteOffset" : 61112, 
-            "target" : 34962
-        }, 
-        {
-            "buffer" : 0, 
-            "byteLength" : 5760, 
-            "byteOffset" : 65584, 
-            "target" : 34963
-        }, 
-        {
-            "buffer" : 0, 
-            "byteLength" : 6708, 
-            "byteOffset" : 71344, 
-            "target" : 34962
-        }, 
-        {
-            "buffer" : 0, 
-            "byteLength" : 6708, 
-            "byteOffset" : 78052, 
-            "target" : 34962
-        }, 
-        {
-            "buffer" : 0, 
-            "byteLength" : 8944, 
-            "byteOffset" : 84760, 
-            "target" : 34962
-        }, 
-        {
-            "buffer" : 0, 
-            "byteLength" : 4472, 
-            "byteOffset" : 93704, 
+            "byteOffset" : 501368, 
             "target" : 34962
         }
     ], 
     "buffers" : [
         {
-            "byteLength" : 98176, 
+            "byteLength" : 505840, 
             "uri" : "qubeenee.bin"
         }
     ], 
@@ -636,10 +636,49 @@
                                         0.0, 
                                         1.0
                                     ], 
-                                    1.0
+                                    0.0, 
+                                    [
+                                        1.0, 
+                                        0.20000000298023224, 
+                                        0.10000000149011612
+                                    ], 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0, 
+                                        1.0
+                                    ], 
+                                    0.13636361062526703, 
+                                    0.24545453488826752, 
+                                    0.0, 
+                                    0.907737672328949, 
+                                    0.0, 
+                                    0.0, 
+                                    0.0, 
+                                    0.6590908765792847, 
+                                    0.0, 
+                                    0.3163636326789856, 
+                                    1.350000023841858, 
+                                    0.19080498814582825, 
+                                    0.2181818187236786, 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ], 
+                                    [
+                                        0.0, 
+                                        0.0, 
+                                        0.0
+                                    ]
                                 ], 
                                 "is_active_output" : false, 
-                                "name" : "Emission", 
+                                "name" : "Principled BSDF", 
                                 "outputs" : [
                                     [
                                         0, 
@@ -648,7 +687,7 @@
                                         0
                                     ]
                                 ], 
-                                "type" : "EMISSION"
+                                "type" : "BSDF_PRINCIPLED"
                             }
                         ]
                     }
@@ -739,7 +778,7 @@
                                     0.44545453786849976, 
                                     0.26363635063171387, 
                                     0.0, 
-                                    0.09545457363128662, 
+                                    0.5992714166641235, 
                                     0.0, 
                                     0.0, 
                                     0.0, 
@@ -785,6 +824,7 @@
         }, 
         {
             "alphaMode" : "BLEND", 
+            "doubleSided" : true, 
             "extensions" : {
                 "S8S_v3d_material_data" : {
                     "blendMode" : {
@@ -792,6 +832,8 @@
                         "dstRGB" : 1, 
                         "srcRGB" : 1
                     }, 
+                    "depthWrite" : false, 
+                    "dithering" : true, 
                     "nodeGraph" : {
                         "edges" : [
                             {
@@ -920,9 +962,9 @@
                             {
                                 "inputs" : [
                                     [
-                                        0.800000011920929, 
-                                        0.800000011920929, 
-                                        0.800000011920929, 
+                                        0.4479883313179016, 
+                                        0.4479883313179016, 
+                                        0.4479883313179016, 
                                         1.0
                                     ], 
                                     0.0, 
@@ -937,19 +979,19 @@
                                         0.800000011920929, 
                                         1.0
                                     ], 
+                                    0.9348716139793396, 
+                                    0.5620748996734619, 
                                     0.0, 
-                                    0.5, 
-                                    0.0, 
-                                    0.5, 
+                                    0.7985775470733643, 
                                     0.0, 
                                     0.0, 
                                     0.0, 
-                                    0.5, 
+                                    0.6590908765792847, 
                                     0.0, 
-                                    0.029999999329447746, 
-                                    1.4500000476837158, 
-                                    0.7862595319747925, 
-                                    0.0, 
+                                    0.3163636326789856, 
+                                    1.350000023841858, 
+                                    0.7915336489677429, 
+                                    0.1418459415435791, 
                                     [
                                         0.0, 
                                         0.0, 
@@ -979,7 +1021,8 @@
                                 "type" : "BSDF_PRINCIPLED"
                             }
                         ]
-                    }
+                    }, 
+                    "renderSide" : "DOUBLE"
                 }
             }, 
             "name" : "transparent"
@@ -1066,12 +1109,12 @@
                             {
                                 "inputs" : [
                                     [
-                                        0.21404114365577698, 
-                                        0.21404114365577698, 
-                                        0.21404114365577698, 
+                                        0.800000011920929, 
+                                        0.800000011920929, 
+                                        0.800000011920929, 
                                         1.0
                                     ], 
-                                    1.0
+                                    0.40000003576278687
                                 ], 
                                 "is_active_output" : false, 
                                 "name" : "Background", 
@@ -1247,26 +1290,9 @@
             "mesh" : 2, 
             "name" : "bit", 
             "translation" : [
-                -3.0, 
+                -6.0, 
                 0.0, 
                 -0.0
-            ]
-        }, 
-        {
-            "extensions" : {
-                "S8S_v3d_node_data" : {
-                    "frustumCulling" : true, 
-                    "groupNames" : [], 
-                    "hidden" : false, 
-                    "renderOrder" : 0
-                }
-            }, 
-            "mesh" : 0, 
-            "name" : "matholderwhite", 
-            "translation" : [
-                0.06355203688144684, 
-                -0.02485582046210766, 
-                24.218271255493164
             ]
         }, 
         {
@@ -1294,7 +1320,7 @@
                 1.0000001192092896
             ], 
             "translation" : [
-                0.0, 
+                -3.0, 
                 0.0, 
                 17.0
             ]
@@ -1312,12 +1338,7 @@
                 }
             }, 
             "mesh" : 3, 
-            "name" : "qubit", 
-            "translation" : [
-                3.0, 
-                0.0, 
-                -0.0
-            ]
+            "name" : "qubit"
         }, 
         {
             "extensions" : {
@@ -1331,9 +1352,26 @@
             "mesh" : 1, 
             "name" : "matholderblack", 
             "translation" : [
-                0.06355203688144684, 
+                -2.936447858810425, 
                 -0.02485582046210766, 
                 28.280128479003906
+            ]
+        }, 
+        {
+            "extensions" : {
+                "S8S_v3d_node_data" : {
+                    "frustumCulling" : true, 
+                    "groupNames" : [], 
+                    "hidden" : false, 
+                    "renderOrder" : 0
+                }
+            }, 
+            "mesh" : 0, 
+            "name" : "matholderwhite", 
+            "translation" : [
+                -2.936447858810425, 
+                -0.02485582046210766, 
+                24.218271255493164
             ]
         }, 
         {
@@ -1349,12 +1387,7 @@
                 }
             }, 
             "mesh" : 4, 
-            "name" : "qubit_controller", 
-            "translation" : [
-                3.0, 
-                0.0, 
-                -0.0
-            ]
+            "name" : "qubit_controller"
         }
     ], 
     "scene" : 0, 
@@ -1362,7 +1395,7 @@
         {
             "extensions" : {
                 "S8S_v3d_scene_data" : {
-                    "aaMethod" : "MSAA8", 
+                    "aaMethod" : "AUTO", 
                     "light" : 0, 
                     "physicallyCorrectLights" : true, 
                     "useHDR" : true, 
@@ -1375,10 +1408,10 @@
             "name" : "Scene", 
             "nodes" : [
                 0, 
-                1, 
                 4, 
-                2, 
                 3, 
+                1, 
+                2, 
                 5
             ]
         }
