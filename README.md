@@ -14,5 +14,9 @@ Wie steuert man am geschicktesten einen 3D Vektor an?
 Es bietet sich statt einer Taste eine Kugel an, in der eine weitere Kugel zu bewegen ist.  
 Ich habe sehr gute Erfahrungen mit dem 3D-Sculpting in VR gemacht dank stereoskopischer Sicht und 3D-Erfassung meiner Handposition.  
 Mit Tools wie LEAP Motion kann man 3D-Vektoren ebenfalls gut ansteuern.  
-Jedenfalls passiert dies in einem visualisiertem virtuellen 3D-Raum. Auch da es hier keine Kollision gibt ist dies geschickt.   
+Jedenfalls passiert dies in einem visualisiertem virtuellen 3D-Raum, auch da es hier keine Kollision gibt ist dies geschickt.   
 
+### Steuerung von qubeenee
+Linker Hand ein Bit: Anklicken um State auf 1 oder 0 zu setzen  
+Rechter Hand ein Qubit: Kugel bewegen um State einen Möglichen State zwischen [0][0][0] und [1][1][1] zu bringen  
+Die beiden kleinen "Knöpfe" starten / stoppen die Aufnahme der (Qu)Bit-States auf die Lochkarte im Hintergrund.
