@@ -2,6 +2,12 @@
 ## Lochkartengenerator für Quantencomputer  
 https://giers.io/qubeenee
 
+### Steuerung mit qubeenee
+
+Linker Hand ein Bit: Anklicken um State auf [1] oder [0] zu setzen  
+Rechter Hand ein Qubit: Kugel bewegen um State einen Möglichen State zwischen [0][0][0] und [1][1][1] zu setzen  
+Die beiden kleinen "Knöpfe" starten / stoppen die Aufnahme der (Qu)Bit-States auf die Lochkarte im Hintergrund.
+
 ### Nachdenken über Schnitstellen für Qubits
 
 Es ist geschickt sich einen Qubit als 3-dimensionalen Vektor vorzustellen.  
@@ -15,8 +21,3 @@ Es bietet sich statt einer Taste eine Kugel an, in der eine weitere Kugel zu bew
 Ich habe sehr gute Erfahrungen mit dem 3D-Sculpting in VR gemacht dank stereoskopischer Sicht und 3D-Erfassung meiner Handposition.  
 Mit Tools wie LEAP Motion kann man 3D-Vektoren ebenfalls gut ansteuern.  
 Jedenfalls passiert dies in einem visualisiertem virtuellen 3D-Raum, auch da es hier keine Kollision gibt ist dies geschickt.   
-
-### Steuerung von qubeenee
-Linker Hand ein Bit: Anklicken um State auf 1 oder 0 zu setzen  
-Rechter Hand ein Qubit: Kugel bewegen um State einen Möglichen State zwischen [0][0][0] und [1][1][1] zu bringen  
-Die beiden kleinen "Knöpfe" starten / stoppen die Aufnahme der (Qu)Bit-States auf die Lochkarte im Hintergrund.
