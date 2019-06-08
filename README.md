@@ -1,6 +1,7 @@
 # qubeenee
+https://giers.io/qubeenee
 
-Interfacing QuBits 
+Interfacing QuBits
 
 Ich stelle mir vor es wäre geschickt die Potentiale eines QuBits auf die eines 3-dimensionalen double-Float Vektors zu beschränken.   
 Statt on- oder off-state, wie beim Bit, ist es beim QuBit zusätzlich die Position der Energie im atomaren Raum, die gespeichert wird.  
