@@ -1,6 +1,6 @@
 # qubeenee
 ## Lochkartengenerator für Quantencomputer  
-https://giers.io/qubeenee
+https://www.victorgiers.com/qubeenee
 
 ### Steuerung mit qubeenee
 
